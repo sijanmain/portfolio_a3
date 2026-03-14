@@ -1,0 +1,21 @@
+{
+  "name": "weathercast-api",
+  "version": "1.0.0",
+  "description": "Simple Weather cast API",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js",
+    "start": "node server.js",
+    "docs": "apidoc -i ./ -o ./apidoc"
+  },
+  "keywords": [],
+  "author": "Sijan Gupta",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "apidoc": "^1.2.0"
+  }
+}
